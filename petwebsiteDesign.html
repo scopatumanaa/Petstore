@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.min.css" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: "Marcellus", serif; 'Trebuchet MS';
+        }
+
+        .heading-1{
+            text-align: center;
+            font-size: 14px;
+            background: linear-gradient(to right, pink, brown);
+            color: white;
+            font-weight: bolder;
+            padding: 7px;
+        }
+
+        .heading-2{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 60px;
+            gap: 10px;
+            background-color: white;
+        }
+        .heading-2 h1{
+            font-size: 14px;
+            letter-spacing: 3px;
+            font-weight: light;
+        }
+        span{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        nav{
+            word-spacing: 20px;
+        }
+        nav a{
+            text-decoration: none;
+            font-size: 16px;
+            color: black;
+        }
+        .ph{
+            font-size: 24px;
+        }
+
+        .hero{
+            padding: 60px;
+            height: 60vh;
+            background-color: rgb(252, 205, 186);
+            color: black;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .hero h2{
+            font-size: 60px;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+        }
+        .btn-1{
+            font-size: 15px;
+            font-weight: bolder;
+            padding: 15px 30px;
+            border-radius: 50px;
+            background-color: grey;
+            color: white;
+            border: 2px solid gray;
+            text-align: center;
+        }
+        .btn-1:hover{
+            cursor: pointer;
+            background-color: lightsalmon;
+        }
+        .btn-2{
+            font-size: 14px;
+            font-weight: bolder;
+            padding: 15px 20px;
+            border-radius: 50px;
+             background-color: rgb(252, 205, 186);
+            color: black;
+            border: 2px solid black;
+            text-align: center;
+        }
+         .btn-2:hover{
+            cursor: pointer;
+            background-color: lightsalmon;
+        }
+
+        section{
+            max-width: 1200px;
+            margin: auto;
+            height: 100vh;
+            background-color: white;
+            color: black;
+            margin-bottom: 200px;
+        }
+        section h3{
+            text-align: center;
+            font-size: 32px;
+            font-weight: lighter;
+            margin-bottom: 50px;
+            margin-top: 30px;
+        }
+        .grid{
+            height: 100vh;
+            display: grid;
+            grid-template-columns: 280px 280px 280px 280px;
+            grid-template-rows: 400px;
+            gap: 20px;
+            padding: 20px;
+            
+        }
+        .grid img{
+            width: 150px;
+            height: 100px;
+        }
+        .shop1{
+            padding: 20px 40px;
+            border-radius: 50px;
+            border: 2px solid white;
+            background-color: rgb(58, 42, 42);
+            color: white;
+            margin-top: 15px;
+        }
+        .dog{
+            height: 90vh;
+            padding: 20px;
+            background-color: rgb(58, 42, 42);
+            color: white;
+            line-height: 55px;
+            border-radius: 20px;
+        }
+        .cat{
+            height: 90vh;
+            padding: 20px;
+            background-color: rgb(240, 159, 129);
+            color: white;
+            line-height: 55px;
+            border-radius: 20px;
+        }
+        .shop2{
+            padding: 20px 40px;
+            border-radius: 50px;
+            border: 2px solid white;
+            background-color:  rgb(240, 159, 129);
+            color: white;
+            margin-top: 130px;
+        }
+        .birds{
+            height: 90vh;
+            padding: 20px;
+            background-color: rgb(212, 206, 206);
+            color: white;
+            line-height: 55px;
+            border-radius: 20px;
+        }
+        .shop3{
+            padding: 20px 40px;
+            border-radius: 50px;
+            border: 2px solid white;
+            background-color: rgb(212, 206, 206);
+            color: white;
+            margin-top: 130px;
+        }
+        .fish{
+            height: 90vh;
+            padding: 20px;
+            background-color: rgb(6, 125, 165);
+            color: white;
+            line-height: 55px;
+            border-radius: 20px;
+        }
+        .shop4{
+             padding: 20px 40px;
+            border-radius: 50px;
+            border: 2px solid white;
+            background-color: rgb(6, 125, 165);
+            color: white;
+            margin-top: 130px;
+        }
+
+       .services{
+        max-width: 1200px;
+        margin: auto;
+        margin-bottom: 50px;
+        padding: 40px;
+       }
+       .title{
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 32px;
+        color: black;
+       }
+       .service-wrapper{
+        display: grid;
+        grid-template-columns: 550px 550px;
+        grid-template-rows: 500px;
+        gap: 20px;
+       }
+       .service-card{
+        background-color: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+       }
+       .service-image{
+        width: 45%;
+        min-height: 260px;
+       }
+       .service-image img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+       }
+       .service-content{
+        width: 55%;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+       }
+       .service-content h2{
+        font-size: 28px;
+        margin-bottom: 20px;
+        color: #222;
+       }
+       .service-content p{
+        color: black;
+        font-weight: bolder;
+        margin-bottom: 50px;
+        line-height: 1.5;
+       }
+       .service-list{
+        margin-bottom: 25px;
+        line-height: 4.5;
+       }
+       .service-item{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+        color: #444;
+        font-size: 15px;
+       }
+       .book-btn{
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 40px;
+        background-color: #2e2a33;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+       }
+
+       .location{
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px;
+        background-color: rgb(252, 205, 186);
+        border-radius: 20px;
+       }
+       .location h2{
+        margin-bottom: 30px;
+        color: grey;
+        word-spacing: 7px;
+        text-align: center;
+        font-weight: bolder;
+       }
+       .location p{
+        line-height: 30px;
+        margin-bottom: 30px;
+        text-align: center;
+        font-weight: bolder;
+       }
+       .book{
+        width: 200px;
+        padding: 14px;
+        border: none;
+        border-radius: 40px;
+        color: white;
+        font-size: 14px;
+        cursor: pointer;
+        margin-left: 200px;
+       }
+       .btn1{
+        background-color: #2e2a33;
+        border: 2px solid #2e2a33;
+        font-weight: bolder;
+       }
+       .btn2{
+        background-color: rgb(252, 205, 186);
+        border: 2px solid #2e2a33;
+        color: black;
+        font-weight: bolder;
+       }
+
+       footer{
+        background-color: #444;
+        color: white;
+        margin-top: -400px;
+        padding: 60px;
+        line-height: 2.5;
+       }
+       footer h4{
+        font-size: 20px;
+        font-weight: bolder;
+       }
+       .foot{
+        padding: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 50px;
+       }
+       footer li{
+        list-style: "";
+       }
+
+        #topBtn{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            background: palevioletred;
+            border: none;
+            border-radius: 20px;
+            font-weight: bolder;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+
+        <div class="heading-1">
+            <p>Get free delivery on orders over $80</p>
+        </div>
+
+        <div class="heading-2">
+
+            <div>
+                <span>
+                    <img src="dog-cat-pet-animal-logo-600nw-2447119691-removebg-preview.png" alt="dog image">
+                    <h1>AYODELE's <br>
+                        Pet Store
+                    </h1>
+               </span>
+            </div>
+
+           <nav>
+                <a href="">Product</a>
+                <a href="">Services</a>
+                <a href="">Locations&Hours</a>
+                <a href="">About Us</a>
+           </nav>
+
+            <div>
+                <i class="ph ph-magnifying-glass"></i>
+                <i class="ph ph-shopping-cart"></i>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="hero">
+        <h2>Your One-Stop Shop <br>
+            for Every Pet's Needs!
+        </h2>
+
+        <button class="btn-1"><i class="ph ph-shopping-cart"></i> Shop All Products</button>
+        <button class="btn-2"><i class="ph ph-calendar"></i> Book a Service</button>
+    </main>
+
+    <section>
+        <h3>Shop by Pet</h3>
+
+        <div class="grid">
+
+            <div class="dog">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7BkwRrKjOKu2TiXri_FNuKiBGFi565FrTgw&s" alt="dog">
+
+                <h2>Dogs</h2>
+
+                <P>Food & Treats</P>
+                <p>Toys</p>
+                <p>Beds & Furniture</p>
+                <p>Outdoor Supplies</p>
+                <p>Clothing</p>
+                
+                <button class="shop1">Shop all &rarr;</button>
+            </div>
+
+            <div class="cat">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/050/393/628/small/cute-curious-gray-and-white-kitten-in-a-long-shot-photo.jpg" alt="cat">
+
+                <h2>Cats</h2>
+
+                <p>Foods & Treats</p>
+                <p>Toys</p>
+                <p>Beds & Furniture</p>
+
+                <button class="shop2">Shop all &rarr;</button>
+            </div>
+
+            <div class="birds">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBJF19C_I93pvw6vGHhs6m4eBx5ttgaQJzlw&s" alt="birds">
+
+                <h2>Birds</h2>
+
+                <p>Foods & Treats</p>
+                <p>Toys</p>
+                <p>Furniture</p>
+
+                <button class="shop3">Shop all &rarr;</button>
+            </div>
+
+            <div class="fish">
+                <img src="https://images.unsplash.com/photo-1516408388733-2f8364f2e00b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHJvcGljYWwlMjBmaXNofGVufDB8fDB8fHww" alt="fish">
+
+                <h2>Fishs</h2>
+
+                <p>Food</p>
+                <p>Aquariums</p>
+                <p>Rocks & Foundations</p>
+
+                <button class="shop4">Shop all &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 class="title">Our Services</h2>
+
+        <div class="service-wrapper">
+
+            <div class="service-card">
+                    <div class="service-image">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="service-content">
+                <div>
+                    <h2> Dog Grooming</h2>
+
+                    <p>
+                        Tail-wagging transformations
+                    </p>
+
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span>Coat Care</span>
+                            <span>$80</span>
+                        </div>
+
+                        <div class="service-item">
+                            <span>Nail Care</span>
+                            <span>$16</span>
+                        </div>
+
+                        <div class="service-item">
+                            <span>Doggie Deluxe Spa Day</span>
+                            <span>$160</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="book-btn">
+                    Book Now
+                </button>
+            </div>
+            </div>
+            
+
+            <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=1200&auto=format&fit=crop" alt="">
+                    </div>
+
+                <div class="service-content">
+
+                    <div>
+                        <h2> Dog Boarding</h2>
+
+                        <p>
+                            Where fun and care never take a day off.                  
+                        </p>
+
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span>Doggy Day-care</span>
+                            <span>$80</span>
+                        </div>
+
+                        <div class="service-item">
+                            <span>Short time Boarding</span>
+                            <span>$80</span>
+                        </div>                        
+                    </div>
+                </div>
+
+                <button class="book-btn">
+                    Book Now
+                </button>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+
+        <div class="location">
+            <h2 >LOCATION & HOURS</h2>
+            <p>Our Knowledgeable and friendly staff is always ready <br> to assit you in making the best choices for your furry, <br> feathered or finned friends.</p>
+
+            <button class="book btn1">Find a store</button>
+            <button class="book btn2">contact Us</button>
+        </div>            
+    </section>
+
+    <footer>
+        <div class="foot">
+
+            
+            <div>
+                <h4>Products</h4>
+                <ul>
+                    <li>Foods & Treats</li>
+                    <li>Toys</li>
+                    <li>Beds & Furniture</li>
+                    <li>Outdoor Supplies</li>
+                    <li>Clothing</li>
+                    <li>Aquarisms</li>
+                    <li>Rocks & Decorations</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Shop by Pet</h4>
+                <ul>
+                    <li>Dogs</li>
+                    <li>Cats</li>
+                    <li>Birds</li>
+                    <li>Fishs</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Our Services</h4>
+                <ul>
+                    <li>Grooming</li>
+                    <li>Boarding</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Our Company</h4>
+                <ul>
+                    <li>Locations & Hours</li>
+                    <li>About Us</li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+
+     <button id="topBtn">Top</button>
+
+    <script>
+        const topBtn = document.getElementById("topBtn");
+         topBtn.onclick = () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+         };
+    </script>
+</body>
+</html>
